@@ -1,0 +1,5 @@
+{
+  "name": "Four-Year Planner",
+  "description": "A tool for university students to visually build their four-year academic plan. Enter your major, minor, and other details to get a generated list of required courses, then drag and drop them into your semester-by-semester schedule. Export your final plan as a PDF.",
+  "requestFramePermissions": []
+}
